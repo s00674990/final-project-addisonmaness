@@ -82,3 +82,40 @@ a {
     padding: 15px 30px;
     margin-top: 30px;
 }
+
+.intro {
+    didsplay: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 24px;
+    padding: 80px 60px;
+    align-items: center;
+    background-color: #141111;
+}
+
+.intro-image {
+    grid-column: 1/7;
+}
+
+.intro-image img {
+    width: 100%;
+}
+
+.intro-text {
+    grid-column: 7/13;
+}
+
+.intro-text h2 {
+    font-size: 48px;
+    color: #b49a6b;
+
+}
+
+.intro-text p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.intro-text a {
+    color: #b49a6b;
+    text-decoration: underline;
+}
