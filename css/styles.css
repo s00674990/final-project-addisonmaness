@@ -64,6 +64,7 @@ a {
 .hero h1 {
     font-size: 100px;
     margin: 0;
+    font-family:"Gothica";
 }
 
 .hero p {
