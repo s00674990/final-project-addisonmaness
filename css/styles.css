@@ -59,6 +59,10 @@ a {
     justify-content: center;
     align-items: center;
     text-align: center;
+    background-image: url('../Images/vampire\ party2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .hero h1 {
