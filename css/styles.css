@@ -51,3 +51,12 @@ a {
     font-size: 32px;
     font-family:"Gothica"
 }
+
+.hero {
+    height: 650px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
