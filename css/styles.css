@@ -84,7 +84,7 @@ a {
 }
 
 .intro {
-    didsplay: grid;
+    display: grid;
     grid-template-columns: repeat(12, 1fr);
     gap: 24px;
     padding: 80px 60px;
