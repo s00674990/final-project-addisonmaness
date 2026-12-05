@@ -2,3 +2,51 @@
     font-family: "Gothica";
     src: url("../fonts/Gothicha\ copy.ttf");
 }
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #141111;
+    color: #e8dfd0;
+    font-family: Georgia, serif;
+}
+
+img {
+    max-width: 100%;
+    disdplay: block;
+
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    padding: 0 60px;
+    background-color:#141111;
+}
+
+.navigation ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation a {
+    color: #e8dfd0;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 32px;
+}
