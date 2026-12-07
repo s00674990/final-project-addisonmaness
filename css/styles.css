@@ -193,3 +193,24 @@ a {
 .footer-links a {
     color: #e8dfd0;
 }
+
+.about-hero {
+    height: 350px;
+    background-color: #420d18;
+    disdplay: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.about-hero h1 {
+    font-size: 80px;
+    color: #b49a6b;
+    margin: 0;
+    font-family: Gothica;
+}
+
+.about-hero p {
+    font-size: 20px;
+}
