@@ -444,3 +444,27 @@ a {
     background-color: #420d18;
     padding: 80px 60px;
 }
+
+.faq h2 {
+    font-family: Gothica;
+    font-size: 48px;
+    color: #b49a6b;
+    text-align: center;
+}
+
+.faq details {
+    max-width: 900px;
+    margin: 0 auto;
+    border-bottom: 1px solid #b49a6b;
+}
+
+.faq summary {
+    font-size: 24px;
+    color: #b49a6b;
+    cursor: pointer;
+}
+
+.faq p {
+    font-size: 18px;
+    line-height: 1.6;
+}
