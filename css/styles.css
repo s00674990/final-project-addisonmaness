@@ -168,7 +168,7 @@ a {
 .footer {
     display: flex;
     justify-content: space-between;
-    align-items:center;
+    align-items: center;
     padding: 40px 60px;
     background-color: #141111;
     border-top: 1px solid #b49a6b;
