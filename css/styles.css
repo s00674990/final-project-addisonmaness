@@ -164,3 +164,32 @@ a {
     font-size: 18px;
     line-height: 1.6;
 }
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    padding: 40px 60px;
+    background-color: #141111;
+    border-top: 1px solid #b49a6b;
+}
+
+.footer h2 {
+    font-size: 32px;
+    color: #b49a6b;
+    margin: 0;
+    font-family: Gothica;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 40px;
+}
+
+.footer-links a {
+    color: #e8dfd0;
+}
