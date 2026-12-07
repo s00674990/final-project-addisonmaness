@@ -454,8 +454,10 @@ a {
 
 .faq details {
     max-width: 900px;
-    margin: 0 auto;
-    border-bottom: 1px solid #b49a6b;
+    margin: 0 auto; 
+    background-color: #141111;
+    border: 1px solid #b49a6b;
+    padding: 24px 30px;
 }
 
 .faq summary {
