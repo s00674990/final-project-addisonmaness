@@ -487,44 +487,54 @@ a {
 
     .logo {
         font-size: 28px;
+
     }
 
     .hero {
         height: 500px;
         padding: 30px 20px;
         text-align: center;
+
     }
 
     .hero h1 {
         font-size: 48px;
+
     }
 
     .hero p {
         font-size: 18px;
+
     }
 
     .intro {
         padding: 40px 20px;
+
     }
 
     .intro-image {
         grid-column: 1/13;
+
     }
 
     .intro-text {
         grid-column: 1/13;
+
     }
 
     .intro-text h2 {
         font-size: 36px;
+
     }
 
     .intro-text p {
         font-size: 18px;
+
     }
 
     .experience {
         padding: 40px 20px;
+
     }
 
     .eat {
@@ -539,6 +549,7 @@ a {
 
     .revel {
         grid-column: 1 / 13;
+
     }
 
     .footer {
@@ -546,9 +557,87 @@ a {
         text-align: center;
         padding: 40px 20px;
         gap: 24px;
+
     }
 
     .footer-links {
         gap: 24px;
+
+    }
+
+    .about-hero {
+        height: 300px;
+        padding: 30px 20px;
+
+    }
+
+    .about-hero h1 {
+        font-size: 48px;
+
+    }
+
+    .about-hero p {
+        font-size: 18px;
+
+    }
+
+    .about-story {
+        padding: 40px 20px;
+
+    }
+
+    .about-evening {
+        padding: 40px 20px;
+
+    }
+
+    .story-image {
+        grid-column: 1 / 13;
+
+    }
+
+    .story-text {
+        grid-column: 1 / 13;
+
+    }
+
+    .evening-image {
+        grid-column: 1 / 13;
+
+    }
+
+    .evening-text {
+        grid-column: 1 / 13;
+
+    }
+
+    .about-story img {
+        height: 300px;
+
+    }
+
+    .about-evening img {
+        height: 300px;
+
+    }
+
+    .about-story h2 {
+        font-size: 36px;    
+
+    }
+
+    .about-evening h2 {
+        font-size: 36px;
+
+    }
+
+    .about-story p {
+        font-size: 18px;
+
+    }
+
+    .about-evening p {
+        font-size: 18px;
+
     }
 }
