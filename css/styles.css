@@ -502,4 +502,42 @@ a {
     .hero p {
         font-size: 18px;
     }
+
+    .intro {
+        padding: 40px 20px;
+    }
+
+    .intro-image {
+        grid-column: 1/13;
+    }
+
+    .intro-text {
+        grid-column: 1/13;
+    }
+
+    .intro-text h2 {
+        font-size: 36px;
+    }
+
+    .intro-text p {
+        font-size: 18px;
+    }
+
+    .experience {
+        padding: 40px 20px;
+    }
+
+    .eat {
+        grid-column: 1 / 13;
+
+    }
+
+    .drink {
+        grid-column: 1 / 13;
+    
+    }
+
+    .revel {
+        grid-column: 1 / 13;
+    }
 }
