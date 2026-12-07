@@ -540,4 +540,15 @@ a {
     .revel {
         grid-column: 1 / 13;
     }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+        gap: 24px;
+    }
+
+    .footer-links {
+        gap: 24px;
+    }
 }
