@@ -331,3 +331,40 @@ a {
     cursor: pointer;
     font-family: Gothica;
 }
+
+/* TICKETS PAGE */
+
+.ticket-section {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 24px;
+    padding: 80px 60px;
+    align-items: center;
+}
+
+.tickets-image {
+    grid-column: 1/7;
+}
+
+.ticket-image img {
+    width: 100%;
+}
+
+.ticket-info {
+    grid-column: 7/13;
+}
+
+.ticket-info h1 {
+    font-size: 64px;
+    color: #b49a6b;
+    font-family: Gothica;
+}
+
+.ticket-info h2 {
+    font-size: 32px;
+}
+
+.ticket-info p {
+    font-size: 20px;
+    line-height: 1.6;
+}
