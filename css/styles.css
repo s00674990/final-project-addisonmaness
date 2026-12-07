@@ -211,6 +211,7 @@ a {
     color: #b49a6b;
     margin: 0;
     font-family: Gothica;
+    text-align: center;
 }
 
 .about-hero p {
@@ -701,7 +702,7 @@ a {
         padding: 16px;
         
     }
-    
+
     .faq {
         padding: 40px 20px;
 
