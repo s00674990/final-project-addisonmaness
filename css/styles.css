@@ -640,4 +640,24 @@ a {
         font-size: 18px;
 
     }
+
+    .coven {
+        padding: 40px 20px;
+        
+    }
+
+    .coven h2 {
+        font-size: 36px;
+
+    }   
+
+    .coven p {
+        font-size: 18px;
+
+    }
+
+    .coven-form {
+        width: 100%;
+
+    }
 }
