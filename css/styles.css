@@ -701,4 +701,25 @@ a {
         padding: 16px;
         
     }
+    
+    .faq {
+        padding: 40px 20px;
+
+    }
+
+    .faq h2 {
+        font-size: 36px;
+
+    }
+
+    .faq details {
+        padding: 16px;
+
+    }
+
+    .faq summary {
+        font-size: 20px;
+
+    }
+
 }
