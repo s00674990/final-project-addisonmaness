@@ -284,3 +284,49 @@ a {
     font-size: 20px;
     line-height: 1.6;
 }
+
+.coven {
+    background-color: #420d18;
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.coven h2 {
+    font-size: 48px;
+    color: #b49a6b;
+    font-family: Gothica;
+}
+
+.coven p {
+    font-size: 20px;
+}
+
+.coven-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 40px auto;
+    text-align: left;
+}
+
+.coven-form label {
+    margin-bottom: 10px;
+}
+
+.coven-form input {
+    padding: 15px;
+    margin-bottom: 24px;
+    background-color: #141111;
+    color: #e8dfd0;
+    border: 1px solid #b49a6b;
+    font-size: 18px;
+}
+
+.coven-form button {
+    background-color: #b49a6b;
+    color: #141111;
+    padding: 15px 30px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
