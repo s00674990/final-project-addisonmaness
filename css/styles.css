@@ -660,4 +660,45 @@ a {
         width: 100%;
 
     }
+
+    .ticket-section {
+    padding: 40px 20px;
+
+    }
+
+    .ticket-image {
+     grid-column: 1 / 13;
+
+    }
+
+    .ticket-info {
+        grid-column: 1 / 13;
+
+    }
+
+    .ticket-info h1 {
+        font-size: 48px;
+
+    }
+
+    .ticket-info h2 {
+        font-size: 28px;
+
+    }
+
+    .ticket-info p {
+        font-size: 18px;
+
+    }
+
+    .ticket-tabs label {
+        padding: 12px 10px;
+        font-size: 16px;
+
+    }
+
+    .tab-content {
+        padding: 16px;
+        
+    }
 }
