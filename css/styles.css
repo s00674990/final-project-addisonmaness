@@ -391,3 +391,51 @@ a {
     font-size 18px;
     cursor: pointer;
 }
+
+.ticket-tabs {
+    margin-top: 40px;
+}
+
+.ticket-tabs label {
+    display: inline-block;
+    background-color: #420d18;
+    color: #e8dfd0;
+    padding: 15px 20px;
+    cursor: pointer;
+    margin-bottom: 0;
+}
+
+.ticket-tabs input[type="radio"] {
+    position: absolute;
+    opacity: 0
+}
+
+.tab-content {
+    border: 1px solid #b49a6b;
+    padding: 24px;
+}
+
+.tab-content div {
+    display: none
+}
+
+#details:checked ~ .tab-content .details-content {
+    display: block;
+}
+
+#admission:checked ~ .tab-content .admission-content {
+    display: block;
+}
+
+#dresscode:checked ~ .tab-content .dresscode-content {
+    display: block;
+}
+
+.ticket-tabs input: checked + label {
+    background-color: #b49a6b;
+    color: #141111;
+}
+
+.tickets-tabs input:focus-visible + label {
+    outline: 2px solid #e8dfd0;
+}
