@@ -439,3 +439,8 @@ a {
 .ticket-tabs input:focus-visible + label {
     outline: 2px solid #e8dfd0;
 }
+
+.faq {
+    background-color: #420d18;
+    padding: 80px 60px;
+}
