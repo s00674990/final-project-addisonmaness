@@ -431,11 +431,11 @@ a {
     display: block;
 }
 
-.ticket-tabs input: checked + label {
+.ticket-tabs input:checked + label {
     background-color: #b49a6b;
     color: #141111;
 }
 
-.tickets-tabs input:focus-visible + label {
+.ticket-tabs input:focus-visible + label {
     outline: 2px solid #e8dfd0;
 }
