@@ -206,12 +206,15 @@ font-size: 18px;
 
 .about-hero {
     height: 350px;
-    background-color: #420d18;
-    display: flex;
+      display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
+    background-image: url('../Images/gothic\ castle.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .about-hero h1 {
