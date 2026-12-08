@@ -211,10 +211,7 @@ font-size: 18px;
     justify-content: center;
     align-items: center;
     text-align: center;
-    background-image: url('../Images/gothic\ castle.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-color: #781c2e
 }
 
 .about-hero h1 {
