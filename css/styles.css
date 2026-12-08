@@ -211,7 +211,10 @@ font-size: 18px;
     justify-content: center;
     align-items: center;
     text-align: center;
-    background-color: #420d18
+    background-image: url('../Images/lace\ texture.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .about-hero h1 {
