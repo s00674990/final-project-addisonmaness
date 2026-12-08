@@ -115,9 +115,13 @@ a {
     line-height: 1.6;
 }
 
-.intro-text a {
-    color: #b49a6b;
-    text-decoration: underline;
+.intro-text .discover-button {
+display: inline-block;
+background-color: #b49a6b;
+color: #141111
+padding: 15px 30px;
+text-decoration: none;
+font-size: 18px;
 }
 
 .experience {
