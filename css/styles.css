@@ -47,6 +47,10 @@ a {
     text-decoration: none;
 }
 
+.navigation a:hover {
+    color: #781c2e;
+}
+
 .logo {
     font-size: 32px;
     font-family:"Gothica"
